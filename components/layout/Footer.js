@@ -78,7 +78,7 @@ const INVESTOR_CHARTER_LINKS = [
   { label: "Investor Grievance", href: "/investor-grievance" },
   { label: "Bank Account List", href: "https://api.ratnakarsecurities.com/uploads/Bank-Account-List.pdf", target: "_blank" },
   { label: "Risk Disclosure on Derivatives", href: "#", isRiskDisclosure: true },
-  { label: "Details of Authorized Persons", href: "https://api.ratnakarsecurities.com/uploads/List-of-Authorised-Persons.pdf", target: "_blank" },
+  { label: "Details of Authorized Persons", href: "/docs/List-of-Authorised-Persons-28-11-2026.pdf", target: "_blank" },
   { label: "Procedures for opening an account", href: "https://api.ratnakarsecurities.com/uploads/Procedures-for-opening-an-account,filing-a-complaint.pdf", target: "_blank" },
   { label: "Dealings between a Client and Stock Broker", href: "https://api.ratnakarsecurities.com/uploads/Requirements__relating_to_dealings_between_a_Client_and_Stock_Broker.pdf", target: "_blank" },
   { label: "Attention Investors", href: "https://api.ratnakarsecurities.com/uploads/Attention-Investors.pdf", target: "_blank" },
