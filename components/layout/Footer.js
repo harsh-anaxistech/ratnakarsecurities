@@ -78,7 +78,7 @@ const INVESTOR_CHARTER_LINKS = [
   { label: "Investor Grievance", href: "/investor-grievance" },
   { label: "Bank Account List", href: "https://api.ratnakarsecurities.com/uploads/Bank-Account-List.pdf", target: "_blank" },
   { label: "Risk Disclosure on Derivatives", href: "#", isRiskDisclosure: true },
-  { label: "Details of Authorized Persons", href: "/docs/List-of-Authorised-Persons-28-11-2026.pdf", target: "_blank" },
+  { label: "Details of Authorized Persons", href: "/docs/List-of-Authorised-Persons.pdf", target: "_blank" },
   { label: "Procedures for opening an account", href: "https://api.ratnakarsecurities.com/uploads/Procedures-for-opening-an-account,filing-a-complaint.pdf", target: "_blank" },
   { label: "Dealings between a Client and Stock Broker", href: "https://api.ratnakarsecurities.com/uploads/Requirements__relating_to_dealings_between_a_Client_and_Stock_Broker.pdf", target: "_blank" },
   { label: "Attention Investors", href: "https://api.ratnakarsecurities.com/uploads/Attention-Investors.pdf", target: "_blank" },
@@ -423,7 +423,7 @@ export default function Footer() {
       <div className="py-8 border-b border-[#00aeee]/15 text-sm sm:text-base text-[#f1f5f9] bg-[#011628]">
         <div className="mx-auto max-w-full px-4 sm:px-6 lg:px-8 space-y-2">
           <h3 className="sr-only">Regulatory Registrations and Redressal Portals</h3>
-          <p className="text-[#f1f5f9]">Ratnakar Securities Pvt. Ltd.: SEBI Registration No. of NSE, BSE : INZ000191735 | SEBI Registration No. of NSDL : IN-DP-632-2021</p>
+          <p className="text-[#f1f5f9]">Ratnakar Securities Limited: SEBI Registration No. of NSE, BSE : INZ000031933 | SEBI Registration No. of NSDL : IN-DP-858-2026</p>
           <p className="text-[#f1f5f9]">Ratnakar Commodities Pvt. Ltd : SEBI Registration No. of MCX : INZ000024138</p>
           <p className="text-[#f1f5f9]">Investor Grievance ID: <a href="mailto:investorgrievance@ratnakarsecurities.com" className="hover:text-white text-[#7dd3fc] transition-colors underline font-medium">investorgrievance@ratnakarsecurities.com</a></p>
           <nav aria-label="Investor Redressal and Regulatory Portals">
