@@ -241,11 +241,11 @@ export default function ContactDetailsSections() {
               <tbody className="text-sm text-slate-800 [&>tr:nth-child(even)]:bg-slate-50/60" style={{ backgroundColor: "#ffffff" }}>
                 <tr>
                   <td className="p-4 border-r border-slate-200 font-bold text-slate-900" style={{ color: "#0f172a" }}>
-                    Ratnakar Securities Pvt. Ltd.
+                    Ratnakar Securities Ltd.
                   </td>
                   <td className="p-4 border-r border-slate-200 leading-relaxed text-slate-700" style={{ color: "#334155" }}>
-                    SEBI Reg No.: INZ000191735 Depository SEBI Reg No.:
-                    IN-DP-632-2021
+                    SEBI Reg No. : INZ000331933, Depository SEBI Reg No :
+                    IN-DP-858-2026
                   </td>
                   <td className="p-4 border-r border-slate-200 leading-relaxed text-slate-700" style={{ color: "#334155" }}>
                     304, Sankalp Square II, Near Jalaram Mandir Crossing,
@@ -301,20 +301,13 @@ export default function ContactDetailsSections() {
                   },
                   {
                     id: 2,
-                    name: "MAYURI AJAY SHAH",
-                    role: "DIRECTORS",
-                    phone: "98980 18051",
-                    email: "kushal@ratnakarsecurities.com",
-                  },
-                  {
-                    id: 3,
                     name: "KUSHAL AJAY SHAH",
                     role: "COMPLIANCE OFFICER",
                     phone: "98980 04688",
                     email: "compliance@ratnakarsecurities.com",
                   },
                   {
-                    id: 4,
+                    id: 3,
                     name: "AJAY NAGINDAS GANDHI",
                     role: "CFO",
                     phone: "94281 23400",
@@ -403,7 +396,7 @@ export default function ContactDetailsSections() {
             <div className="text-sm space-y-1.5 leading-relaxed font-medium" style={{ color: "#ffffff" }}>
               <p className="text-white font-bold" style={{ color: "#ffffff" }}>Aditya Pancholi</p>
               <p className="text-[#bae6fd] font-semibold" style={{ color: "#bae6fd" }}>
-                Company Secretary and Compliance Officer
+                Company Secretary
               </p>
               <p className="text-white" style={{ color: "#ffffff" }}>304, Sankalp Square II,</p>
               <p className="text-white" style={{ color: "#ffffff" }}>Near Jalaram Mandir Crossing,</p>
